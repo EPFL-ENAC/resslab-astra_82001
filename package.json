@@ -31,7 +31,7 @@
   },
   "devDependencies": {
     "@evilmartians/lefthook": "^1.10.10",
-    "@quasar/app-vite": "^2.0.8",
+    "@quasar/app-vite": "^3.3.0",
     "@quasar/quasar-app-extension-qmarkdown": "^2.0.4",
     "@types/node": "^12.20.21",
     "@typescript-eslint/eslint-plugin": "^8.22.0",
